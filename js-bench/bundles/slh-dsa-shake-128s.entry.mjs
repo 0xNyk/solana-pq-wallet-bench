@@ -1,0 +1,1 @@
+export { slh_dsa_shake_128s } from "@noble/post-quantum/slh-dsa.js";

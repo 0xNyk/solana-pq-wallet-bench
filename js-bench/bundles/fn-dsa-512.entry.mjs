@@ -1,0 +1,1 @@
+export { falcon512padded } from "@noble/post-quantum/falcon.js";

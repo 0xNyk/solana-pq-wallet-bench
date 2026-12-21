@@ -1,0 +1,453 @@
+{
+  "node_version": "v24.24.0",
+  "bundles": {
+    "ed25519": {
+      "scheme": "ed25519",
+      "minified_bytes": 33132,
+      "gzip_bytes": 12858,
+      "brotli_bytes": 11616
+    },
+    "ml-dsa-44": {
+      "scheme": "ml-dsa-44",
+      "minified_bytes": 27500,
+      "gzip_bytes": 9837,
+      "brotli_bytes": 8398
+    },
+    "fn-dsa-512": {
+      "scheme": "fn-dsa-512",
+      "minified_bytes": 78546,
+      "gzip_bytes": 25624,
+      "brotli_bytes": 20615
+    },
+    "slh-dsa-shake-128s": {
+      "scheme": "slh-dsa-shake-128s",
+      "minified_bytes": 25440,
+      "gzip_bytes": 8957,
+      "brotli_bytes": 7930
+    },
+    "slh-dsa-shake-128f": {
+      "scheme": "slh-dsa-shake-128f",
+      "minified_bytes": 25436,
+      "gzip_bytes": 8956,
+      "brotli_bytes": 7916
+    },
+    "all": {
+      "scheme": "all",
+      "minified_bytes": 135985,
+      "gzip_bytes": 47444,
+      "brotli_bytes": 39065
+    }
+  },
+  "pure_js_v8": [
+    {
+      "tier": "pure_js_v8",
+      "scheme": "ed25519",
+      "library": "@noble/curves@2.5.0",
+      "payload_name": "tx_transfer_200b",
+      "payload_bytes": 200,
+      "pubkey_bytes": 32,
+      "seckey_bytes": 32,
+      "sig_bytes": 64,
+      "bundle_minified_bytes": 33132,
+      "bundle_gzip_bytes": 12858,
+      "bundle_brotli_bytes": 11616,
+      "heap_delta_bytes": 6115200,
+      "keygen": {
+        "iterations": 200,
+        "p50_ms": 0.33715399999994133,
+        "p95_ms": 0.5574410000000398,
+        "p99_ms": 0.6080540000000383,
+        "max_ms": 0.8417189999998982,
+        "mean_ms": 0.3573246649999987,
+        "ops_per_sec": 2798.5753516343566
+      },
+      "sign": {
+        "iterations": 200,
+        "p50_ms": 0.5747519999999895,
+        "p95_ms": 1.0654020000000628,
+        "p99_ms": 1.1324710000000096,
+        "max_ms": 1.2134240000000318,
+        "mean_ms": 0.6660713349999986,
+        "ops_per_sec": 1501.3406934859343
+      },
+      "verify": {
+        "iterations": 200,
+        "p50_ms": 1.3303920000000744,
+        "p95_ms": 2.3669250000000375,
+        "p99_ms": 2.5062239999999747,
+        "max_ms": 2.559872999999925,
+        "mean_ms": 1.6588536000000045,
+        "ops_per_sec": 602.825951608989
+      }
+    },
+    {
+      "tier": "pure_js_v8",
+      "scheme": "ml-dsa-44",
+      "library": "@noble/post-quantum@0.8.0",
+      "payload_name": "tx_transfer_200b",
+      "payload_bytes": 200,
+      "pubkey_bytes": 1312,
+      "seckey_bytes": 2560,
+      "sig_bytes": 2420,
+      "bundle_minified_bytes": 27500,
+      "bundle_gzip_bytes": 9837,
+      "bundle_brotli_bytes": 8398,
+      "heap_delta_bytes": 0,
+      "keygen": {
+        "iterations": 200,
+        "p50_ms": 0.17267500000002656,
+        "p95_ms": 0.42357799999990675,
+        "p99_ms": 0.7161049999999705,
+        "max_ms": 0.7552430000000641,
+        "mean_ms": 0.23068609499999637,
+        "ops_per_sec": 4334.895000931962
+      },
+      "sign": {
+        "iterations": 200,
+        "p50_ms": 0.5267810000000281,
+        "p95_ms": 1.5486980000000585,
+        "p99_ms": 2.7072829999999612,
+        "max_ms": 3.241709000000128,
+        "mean_ms": 0.6724881799999912,
+        "ops_per_sec": 1487.01498366858
+      },
+      "verify": {
+        "iterations": 200,
+        "p50_ms": 0.18625999999994747,
+        "p95_ms": 0.3546129999999721,
+        "p99_ms": 0.5824119999999766,
+        "max_ms": 1.2734650000002148,
+        "mean_ms": 0.2095817649999981,
+        "ops_per_sec": 4771.407474309653
+      }
+    },
+    {
+      "tier": "pure_js_v8",
+      "scheme": "fn-dsa-512",
+      "library": "@noble/post-quantum@0.8.0 (falcon512padded)",
+      "payload_name": "tx_transfer_200b",
+      "payload_bytes": 200,
+      "pubkey_bytes": 897,
+      "seckey_bytes": 1281,
+      "sig_bytes": 666,
+      "bundle_minified_bytes": 78546,
+      "bundle_gzip_bytes": 25624,
+      "bundle_brotli_bytes": 20615,
+      "heap_delta_bytes": 31181472,
+      "keygen": {
+        "iterations": 30,
+        "p50_ms": 148.90467499999977,
+        "p95_ms": 211.69679499999984,
+        "p99_ms": 222.083756,
+        "max_ms": 222.083756,
+        "mean_ms": 151.53997719999998,
+        "ops_per_sec": 6.598918770326963
+      },
+      "sign": {
+        "iterations": 200,
+        "p50_ms": 2.693076999999903,
+        "p95_ms": 3.3972520000006625,
+        "p99_ms": 4.27280299999984,
+        "max_ms": 4.5738970000002155,
+        "mean_ms": 2.768616564999975,
+        "ops_per_sec": 361.191221869327
+      },
+      "verify": {
+        "iterations": 200,
+        "p50_ms": 0.42267699999956676,
+        "p95_ms": 0.5684019999998782,
+        "p99_ms": 0.6611750000001848,
+        "max_ms": 0.7188070000001971,
+        "mean_ms": 0.4423596849999876,
+        "ops_per_sec": 2260.6038341853596
+      }
+    },
+    {
+      "tier": "pure_js_v8",
+      "scheme": "slh-dsa-shake-128f",
+      "library": "@noble/post-quantum@0.8.0",
+      "payload_name": "tx_transfer_200b",
+      "payload_bytes": 200,
+      "pubkey_bytes": 32,
+      "seckey_bytes": 64,
+      "sig_bytes": 17088,
+      "bundle_minified_bytes": 25436,
+      "bundle_gzip_bytes": 8956,
+      "bundle_brotli_bytes": 7916,
+      "heap_delta_bytes": 10798392,
+      "keygen": {
+        "iterations": 20,
+        "p50_ms": 5.142296999999417,
+        "p95_ms": 5.469551000000138,
+        "p99_ms": 5.885253999999804,
+        "max_ms": 5.885253999999804,
+        "mean_ms": 5.18794025000002,
+        "ops_per_sec": 192.7547257314685
+      },
+      "sign": {
+        "iterations": 20,
+        "p50_ms": 119.26123299999927,
+        "p95_ms": 124.37892699999975,
+        "p99_ms": 124.53586300000097,
+        "max_ms": 124.53586300000097,
+        "mean_ms": 120.3940035999999,
+        "ops_per_sec": 8.306061515508906
+      },
+      "verify": {
+        "iterations": 20,
+        "p50_ms": 7.053518000000622,
+        "p95_ms": 7.221426000000065,
+        "p99_ms": 7.327934000000823,
+        "max_ms": 7.327934000000823,
+        "mean_ms": 7.067678049999904,
+        "ops_per_sec": 141.48918399020928
+      }
+    },
+    {
+      "tier": "pure_js_v8",
+      "scheme": "slh-dsa-shake-128s",
+      "library": "@noble/post-quantum@0.8.0",
+      "payload_name": "tx_transfer_200b",
+      "payload_bytes": 200,
+      "pubkey_bytes": 32,
+      "seckey_bytes": 64,
+      "sig_bytes": 7856,
+      "bundle_minified_bytes": 25440,
+      "bundle_gzip_bytes": 8957,
+      "bundle_brotli_bytes": 7930,
+      "heap_delta_bytes": 17748056,
+      "keygen": {
+        "iterations": 5,
+        "p50_ms": 328.80570400000033,
+        "p95_ms": 333.0401920000022,
+        "p99_ms": 333.0401920000022,
+        "max_ms": 333.0401920000022,
+        "mean_ms": 329.468040400001,
+        "ops_per_sec": 3.0351957621926506
+      },
+      "sign": {
+        "iterations": 5,
+        "p50_ms": 2465.9963300000018,
+        "p95_ms": 2622.216389000001,
+        "p99_ms": 2622.216389000001,
+        "max_ms": 2622.216389000001,
+        "mean_ms": 2514.642678799999,
+        "ops_per_sec": 0.39767081360330897
+      },
+      "verify": {
+        "iterations": 5,
+        "p50_ms": 2.5379439999960596,
+        "p95_ms": 2.5892989999993006,
+        "p99_ms": 2.5892989999993006,
+        "max_ms": 2.5892989999993006,
+        "mean_ms": 2.538602799999353,
+        "ops_per_sec": 393.91747302896493
+      }
+    },
+    {
+      "tier": "pure_js_v8",
+      "scheme": "ed25519",
+      "library": "@noble/curves@2.5.0",
+      "payload_name": "tx_swap_1200b",
+      "payload_bytes": 1200,
+      "pubkey_bytes": 32,
+      "seckey_bytes": 32,
+      "sig_bytes": 64,
+      "bundle_minified_bytes": 33132,
+      "bundle_gzip_bytes": 12858,
+      "bundle_brotli_bytes": 11616,
+      "heap_delta_bytes": 0,
+      "keygen": {
+        "iterations": 200,
+        "p50_ms": 0.2665310000011232,
+        "p95_ms": 0.5844010000000708,
+        "p99_ms": 0.8087840000007418,
+        "max_ms": 1.0216980000041076,
+        "mean_ms": 0.31060599499985986,
+        "ops_per_sec": 3219.512875147343
+      },
+      "sign": {
+        "iterations": 200,
+        "p50_ms": 0.5640780000030645,
+        "p95_ms": 0.6493619999964722,
+        "p99_ms": 0.981288000002678,
+        "max_ms": 1.0616829999999027,
+        "mean_ms": 0.5842802500001563,
+        "ops_per_sec": 1711.5074486938975
+      },
+      "verify": {
+        "iterations": 200,
+        "p50_ms": 1.2229799999986426,
+        "p95_ms": 1.3578229999984615,
+        "p99_ms": 1.8664629999984754,
+        "max_ms": 2.156879000001936,
+        "mean_ms": 1.2493479700002716,
+        "ops_per_sec": 800.4175169867067
+      }
+    },
+    {
+      "tier": "pure_js_v8",
+      "scheme": "ml-dsa-44",
+      "library": "@noble/post-quantum@0.8.0",
+      "payload_name": "tx_swap_1200b",
+      "payload_bytes": 1200,
+      "pubkey_bytes": 1312,
+      "seckey_bytes": 2560,
+      "sig_bytes": 2420,
+      "bundle_minified_bytes": 27500,
+      "bundle_gzip_bytes": 9837,
+      "bundle_brotli_bytes": 8398,
+      "heap_delta_bytes": 16096144,
+      "keygen": {
+        "iterations": 200,
+        "p50_ms": 0.16620299999340205,
+        "p95_ms": 0.20994600000267383,
+        "p99_ms": 0.314195999999356,
+        "max_ms": 0.31779599999572383,
+        "mean_ms": 0.1737060599999677,
+        "ops_per_sec": 5756.8515456523855
+      },
+      "sign": {
+        "iterations": 200,
+        "p50_ms": 0.45911599999817554,
+        "p95_ms": 1.229101000004448,
+        "p99_ms": 1.4434369999944465,
+        "max_ms": 1.8075140000000829,
+        "mean_ms": 0.5659680350003691,
+        "ops_per_sec": 1766.8842375512388
+      },
+      "verify": {
+        "iterations": 200,
+        "p50_ms": 0.18920600000274135,
+        "p95_ms": 0.2036020000014105,
+        "p99_ms": 0.23639800000091782,
+        "max_ms": 0.24923799999669427,
+        "mean_ms": 0.19134164999995845,
+        "ops_per_sec": 5226.253667198005
+      }
+    },
+    {
+      "tier": "pure_js_v8",
+      "scheme": "fn-dsa-512",
+      "library": "@noble/post-quantum@0.8.0 (falcon512padded)",
+      "payload_name": "tx_swap_1200b",
+      "payload_bytes": 1200,
+      "pubkey_bytes": 897,
+      "seckey_bytes": 1281,
+      "sig_bytes": 666,
+      "bundle_minified_bytes": 78546,
+      "bundle_gzip_bytes": 25624,
+      "bundle_brotli_bytes": 20615,
+      "heap_delta_bytes": 25638368,
+      "keygen": {
+        "iterations": 30,
+        "p50_ms": 140.7791969999962,
+        "p95_ms": 187.43329700000322,
+        "p99_ms": 193.2573560000019,
+        "max_ms": 193.2573560000019,
+        "mean_ms": 144.4815264000002,
+        "ops_per_sec": 6.921300078402263
+      },
+      "sign": {
+        "iterations": 200,
+        "p50_ms": 2.289947999997821,
+        "p95_ms": 3.8412349999998696,
+        "p99_ms": 4.819778999997652,
+        "max_ms": 5.4261570000016945,
+        "mean_ms": 2.4335056650001206,
+        "ops_per_sec": 410.9298015543968
+      },
+      "verify": {
+        "iterations": 200,
+        "p50_ms": 0.4104049999950803,
+        "p95_ms": 0.6278670000028796,
+        "p99_ms": 1.1789980000030482,
+        "max_ms": 1.381309999997029,
+        "mean_ms": 0.4455528999996386,
+        "ops_per_sec": 2244.402404295452
+      }
+    },
+    {
+      "tier": "pure_js_v8",
+      "scheme": "slh-dsa-shake-128f",
+      "library": "@noble/post-quantum@0.8.0",
+      "payload_name": "tx_swap_1200b",
+      "payload_bytes": 1200,
+      "pubkey_bytes": 32,
+      "seckey_bytes": 64,
+      "sig_bytes": 17088,
+      "bundle_minified_bytes": 25436,
+      "bundle_gzip_bytes": 8956,
+      "bundle_brotli_bytes": 7916,
+      "heap_delta_bytes": 10986904,
+      "keygen": {
+        "iterations": 20,
+        "p50_ms": 5.053561000000627,
+        "p95_ms": 5.120196000003489,
+        "p99_ms": 5.140544999994745,
+        "max_ms": 5.140544999994745,
+        "mean_ms": 5.056736099999762,
+        "ops_per_sec": 197.75601894669705
+      },
+      "sign": {
+        "iterations": 20,
+        "p50_ms": 118.7895389999976,
+        "p95_ms": 119.68794999999955,
+        "p99_ms": 123.05607600000076,
+        "max_ms": 123.05607600000076,
+        "mean_ms": 118.92926244999944,
+        "ops_per_sec": 8.408359552556904
+      },
+      "verify": {
+        "iterations": 20,
+        "p50_ms": 7.314446999997017,
+        "p95_ms": 7.550339000001259,
+        "p99_ms": 10.706765999995696,
+        "max_ms": 10.706765999995696,
+        "mean_ms": 7.476692549999643,
+        "ops_per_sec": 133.74897968755553
+      }
+    },
+    {
+      "tier": "pure_js_v8",
+      "scheme": "slh-dsa-shake-128s",
+      "library": "@noble/post-quantum@0.8.0",
+      "payload_name": "tx_swap_1200b",
+      "payload_bytes": 1200,
+      "pubkey_bytes": 32,
+      "seckey_bytes": 64,
+      "sig_bytes": 7856,
+      "bundle_minified_bytes": 25440,
+      "bundle_gzip_bytes": 8957,
+      "bundle_brotli_bytes": 7930,
+      "heap_delta_bytes": 0,
+      "keygen": {
+        "iterations": 5,
+        "p50_ms": 329.7065720000028,
+        "p95_ms": 331.47066499999346,
+        "p99_ms": 331.47066499999346,
+        "max_ms": 331.47066499999346,
+        "mean_ms": 328.0923106000002,
+        "ops_per_sec": 3.047922696424204
+      },
+      "sign": {
+        "iterations": 5,
+        "p50_ms": 2501.2199020000044,
+        "p95_ms": 2544.451449,
+        "p99_ms": 2544.451449,
+        "max_ms": 2544.451449,
+        "mean_ms": 2507.9144234000037,
+        "ops_per_sec": 0.39873768844324853
+      },
+      "verify": {
+        "iterations": 5,
+        "p50_ms": 2.489415000003646,
+        "p95_ms": 2.575742999993963,
+        "p99_ms": 2.575742999993963,
+        "max_ms": 2.575742999993963,
+        "mean_ms": 2.506025799998315,
+        "ops_per_sec": 399.0381902694986
+      }
+    }
+  ]
+}

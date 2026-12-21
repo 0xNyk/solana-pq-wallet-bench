@@ -1,0 +1,32 @@
+[package]
+name = "solana-pq-wasm-bench"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[lib]
+crate-type = ["cdylib"]
+
+[features]
+default = []
+ed25519 = ["dep:ed25519-dalek"]
+ml-dsa-44 = ["dep:fips204"]
+fn-dsa-512 = ["dep:fn-dsa"]
+slh-dsa-128s = ["dep:fips205", "fips205/slh-dsa-shake-128s"]
+slh-dsa-128f = ["dep:fips205", "fips205/slh-dsa-shake-128f"]
+all = ["ed25519", "ml-dsa-44", "fn-dsa-512", "slh-dsa-128s", "slh-dsa-128f"]
+
+[dependencies]
+ed25519-dalek = { version = "2", default-features = false, features = ["fast", "rand_core"], optional = true }
+fips204 = { version = "0.5.2", default-features = false, features = ["ml-dsa-44"], optional = true }
+fips205 = { version = "0.5.0", default-features = false, optional = true }
+fn-dsa = { version = "0.4.0", default-features = false, features = ["no_avx2"], optional = true }
+rand_chacha = { version = "0.3", default-features = false }
+rand_core = { version = "0.6", default-features = false }
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

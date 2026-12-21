@@ -1,0 +1,59 @@
+{
+  "cortex_m4_elf": [
+    {
+      "scheme": "ed25519",
+      "target": "thumbv7em-none-eabi",
+      "text_bytes": 32838,
+      "rodata_bytes": 416,
+      "data_bytes": 0,
+      "bss_bytes": 0,
+      "flash_bytes": 33254,
+      "static_ram_bytes": 0,
+      "fits_ledger_400kb_flash": true
+    },
+    {
+      "scheme": "ml-dsa-44",
+      "target": "thumbv7em-none-eabi",
+      "text_bytes": 18708,
+      "rodata_bytes": 1272,
+      "data_bytes": 0,
+      "bss_bytes": 0,
+      "flash_bytes": 19980,
+      "static_ram_bytes": 0,
+      "fits_ledger_400kb_flash": true
+    },
+    {
+      "scheme": "fn-dsa-512",
+      "target": "thumbv7em-none-eabi",
+      "text_bytes": 43210,
+      "rodata_bytes": 47196,
+      "data_bytes": 0,
+      "bss_bytes": 0,
+      "flash_bytes": 90406,
+      "static_ram_bytes": 0,
+      "fits_ledger_400kb_flash": true
+    },
+    {
+      "scheme": "slh-dsa-128f",
+      "target": "thumbv7em-none-eabi",
+      "text_bytes": 16000,
+      "rodata_bytes": 200,
+      "data_bytes": 0,
+      "bss_bytes": 0,
+      "flash_bytes": 16200,
+      "static_ram_bytes": 0,
+      "fits_ledger_400kb_flash": true
+    },
+    {
+      "scheme": "slh-dsa-128s",
+      "target": "thumbv7em-none-eabi",
+      "text_bytes": 15950,
+      "rodata_bytes": 200,
+      "data_bytes": 0,
+      "bss_bytes": 0,
+      "flash_bytes": 16150,
+      "static_ram_bytes": 0,
+      "fits_ledger_400kb_flash": true
+    }
+  ]
+}

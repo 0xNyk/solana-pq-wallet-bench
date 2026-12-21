@@ -1,0 +1,22 @@
+[package]
+name = "solana-pq-wallet-bench"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Empirical Solana Post-Quantum wallet-signing benchmark suite across Native Rust, Browser WASM, Pure JS, and Cortex-M4 hardware-wallet budgets"
+
+[dependencies]
+ed25519-dalek = { version = "2", default-features = false, features = ["fast", "rand_core"] }
+fips204 = { version = "0.5.2", default-features = false, features = ["ml-dsa-44", "default-rng"] }
+fips205 = { version = "0.5.0", default-features = false, features = ["slh-dsa-shake-128s", "slh-dsa-shake-128f", "default-rng"] }
+fn-dsa = { version = "0.4.0", default-features = false, features = ["no_avx2"] }
+ml-dsa = { version = "0.1.3", default-features = false, features = ["getrandom"] }
+rand_chacha = "0.3"
+rand_core_06 = { package = "rand_core", version = "0.6" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
