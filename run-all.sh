@@ -2,7 +2,7 @@
 set -euo pipefail
 
 export PATH="$HOME/.cargo/bin:$PATH"
-ROOT="$(cd "$(dirname "$0")" && pwd)"
+export ROOT="$(cd "$(dirname "$0")" && pwd)"
 cd "$ROOT"
 
 echo "=== [1/5] Native Rust (x86_64) benchmark + Ledger APDU & hardware models ==="
@@ -28,10 +28,10 @@ node "$ROOT/js-bench/bench-js.mjs" "$ROOT/results_js.json"
 
 echo "=== [5/5] Build Cortex-M4 (thumbv7em-none-eabi) no_std ELFs + arm-none-eabi-size ==="
 python3 - <<'PY'
-import json, subprocess
+import json, os, subprocess
 from pathlib import Path
 
-root = Path("/workspace/solana-pq-wallet-bench")
+root = Path(os.environ["ROOT"])
 feats = ["ed25519", "ml-dsa-44", "fn-dsa-512", "slh-dsa-128f", "slh-dsa-128s"]
 rows = []
 for feat in feats:

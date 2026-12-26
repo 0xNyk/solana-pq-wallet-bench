@@ -7,7 +7,7 @@ import subprocess
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path("/workspace/solana-pq-wallet-bench")
+ROOT = Path(__file__).resolve().parents[1]
 
 
 def read_json(name: str):
