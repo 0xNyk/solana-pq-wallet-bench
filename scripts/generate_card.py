@@ -5,7 +5,7 @@ import math
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
-ROOT = Path("/workspace/solana-pq-wallet-bench")
+ROOT = Path(__file__).resolve().parents[1]
 DATA = json.loads((ROOT / "results.json").read_text(encoding="utf-8"))
 
 W, H = 1600, 900
